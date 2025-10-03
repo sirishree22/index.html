@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <marquee behavior="scroll" direction="right">
+        Hello World!!
+    </marquee>
+    <marquee behavior="slide" direction="">
+        Hello World!!
+    </marquee>
+    <marquee behavior="alternate" direction="">
+        Hello World!!
+    </marquee>
+    <marquee behavior="" direction="right" scrollamount="60">
+        <img src="https://pin.it/7GNAGjYZJ" height="" alt="">
+        <img src="https://pin.it/40ltk9uIV" alt="" height="">
+    </marquee>
+    <marquee behavior="alternate" direction="up" width="500px" height="500px">
+</body>
+</html>

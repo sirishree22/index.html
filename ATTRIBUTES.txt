@@ -1,0 +1,7 @@
+ATTRIBUTES
+
+# attributes are used to define the characters of an html element.
+# attributes must be written in lowercase.
+# attributes are always used in opening tags.
+# attributes are used as name="value", here value must be in double quotes.
+# we can assign multiple attributes to a single element.
